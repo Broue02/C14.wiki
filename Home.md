@@ -1,1 +1,1 @@
-Welcome to the C14 wiki!
+bienvenue dans le WIKI du generateur de profil RDP 
